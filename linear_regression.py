@@ -31,6 +31,7 @@ import numpy as np
 rmse=np.sqrt(mse)
 print("mse",mse)
 print("rmse",rmse)
+#graph 
 import matplotlib.pyplot as plt
 plt.scatter(X_test,y_test)
 plt.plot(X_test,predic)
